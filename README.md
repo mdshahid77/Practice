@@ -9,6 +9,7 @@
 | [0219-contains-duplicate-ii](https://github.com/mdshahid77/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/mdshahid77/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/mdshahid77/leetcode/tree/master/0283-move-zeroes) |
+| [0904-fruit-into-baskets](https://github.com/mdshahid77/leetcode/tree/master/0904-fruit-into-baskets) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/mdshahid77/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Binary Search
 |  |
@@ -22,6 +23,7 @@
 | [0217-contains-duplicate](https://github.com/mdshahid77/leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/mdshahid77/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/mdshahid77/leetcode/tree/master/0268-missing-number) |
+| [0904-fruit-into-baskets](https://github.com/mdshahid77/leetcode/tree/master/0904-fruit-into-baskets) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/mdshahid77/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sorting
 |  |
@@ -33,6 +35,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mdshahid77/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0219-contains-duplicate-ii](https://github.com/mdshahid77/leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0904-fruit-into-baskets](https://github.com/mdshahid77/leetcode/tree/master/0904-fruit-into-baskets) |
 ## Math
 |  |
 | ------- |
