@@ -16,6 +16,7 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/mdshahid77/leetcode/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/mdshahid77/leetcode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/mdshahid77/leetcode/tree/master/0278-first-bad-version) |
 ## Hash Table
 |  |
 | ------- |
@@ -57,4 +58,8 @@
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/mdshahid77/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/mdshahid77/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
